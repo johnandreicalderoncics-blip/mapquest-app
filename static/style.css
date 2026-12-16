@@ -1059,7 +1059,7 @@ body.using-mouse :focus {
 .btn__ripple {
   position: absolute;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.5);
   transform: scale(0);
   pointer-events: none;
 }
