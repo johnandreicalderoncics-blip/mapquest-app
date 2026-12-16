@@ -33,6 +33,7 @@ class TestIndexPage:
         response = client.get("/")
         body = response.get_data(as_text=True)
         assert response.status_code == 200
+        assert "Enter a starting point and destination to get directions." in body
         assert 'action="/route"' in body
         assert 'name="origin"' in body
         assert 'name="destination"' in body
